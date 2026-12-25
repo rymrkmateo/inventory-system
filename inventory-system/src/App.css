@@ -1,0 +1,19 @@
+:root{--blue:#0b3d91;--red:#c62828;font-family:system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f5f8;color:#17202e}
+header,nav{display:flex;align-items:center;gap:8px;background:var(--blue);color:#fff;padding:10px 14px}
+header{position:sticky;top:0}
+header b{flex:1}
+nav{position:fixed;bottom:0;width:100%;padding:6px}
+nav button{flex:1;margin:0}
+nav button.on{background:#fff;color:var(--blue)}
+main{max-width:600px;margin:auto;padding:14px 14px 90px}
+.login{padding-top:18vh;text-align:center}
+input,select,button{font:inherit;width:100%;padding:11px;margin:5px 0;border:1px solid #c5ccd8;border-radius:6px}
+button{background:var(--blue);color:#fff;border:0}
+header button{width:auto;background:var(--red)}
+button.plain{width:auto;background:none;color:var(--blue);padding:6px}
+article{display:flex;align-items:center;gap:8px;background:#fff;padding:10px;border-bottom:1px solid #dde2ea}
+article div{flex:1}
+small{display:block;color:#5b6573}
+.low,.error{color:var(--red)}
